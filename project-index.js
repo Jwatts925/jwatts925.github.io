@@ -57,7 +57,24 @@ const projectIndexData = [
     ],
   },
   { name: "YMCA - Redwood City", address: "Redwood City, CA", slug: "ymca-redwood-city", images: 79 },
-  { name: "SSF Wellness", address: "South San Francisco, CA", slug: "ssf-wellness", images: 10 },
+  {
+    name: "SSF Wellness",
+    address: "South San Francisco, CA",
+    slug: "ssf-wellness",
+    images: 10,
+    galleryImages: [
+      { file: "site-01.jpg", alt: "Completed SSF Wellness building viewed from Mission Road", width: 2000, height: 1333 },
+      { file: "site-02.jpg", alt: "Front elevation of SSF Wellness with white and charcoal metal panels", width: 2000, height: 1289 },
+      { file: "site-03.jpg", alt: "Upward detail of charcoal cladding and windows at SSF Wellness", width: 1333, height: 2000 },
+      { file: "site-04.jpg", alt: "SSF Wellness entrance elevation and landscaped frontage", width: 2000, height: 1333 },
+      { file: "site-05.jpg", alt: "Long SSF Wellness elevation with ribbon windows and sunshades", width: 2000, height: 1744 },
+      { file: "site-06.jpg", alt: "Low-angle view of the SSF Wellness charcoal-clad vertical volume", width: 2000, height: 1333 },
+      { file: "site-07.jpg", alt: "Corner glazing and projecting white panel bands at SSF Wellness", width: 2000, height: 1333 },
+      { file: "site-08.jpg", alt: "Upper charcoal and white metal-panel volumes at SSF Wellness", width: 2000, height: 1524 },
+      { file: "site-09.jpg", alt: "SSF Wellness sunshade and metal-panel facade detail", width: 2000, height: 1333 },
+      { file: "site-10.jpg", alt: "Wide completed view of the SSF Wellness building", width: 2000, height: 1333 }
+    ]
+  },
   {
     name: "SEP 7 - SFPUC", address: "San Francisco, CA", slug: "sep-7-sfpuc",
     galleryImages: [
@@ -65,6 +82,9 @@ const projectIndexData = [
       { file: "model-02.webp", alt: "Isometric model showing corner glazing, window openings, and the roof perimeter", width: 2048, height: 1107 },
       { file: "model-03.webp", alt: "Opposite isometric view of the glazing, window openings, and roof perimeter", width: 2048, height: 1259 },
       { file: "model-04.webp", alt: "Isometric façade model showing the long elevation with vertical fins", width: 1768, height: 1083 },
+      { file: "progress-2026-12-16-01.jpg", alt: "SEP 7 SFPUC curtain wall installation at the building corner", width: 2000, height: 1569 },
+      { file: "progress-2026-12-16-02.jpg", alt: "SEP 7 SFPUC facade installation in progress along the street elevation", width: 2000, height: 1333 },
+      { file: "progress-2026-12-16-03.jpg", alt: "SEP 7 SFPUC glazed curtain wall elevation during construction", width: 2000, height: 1657 },
       { file: "site-7442.webp", alt: "Boom lifts beside two timber structures during façade installation", width: 1800, height: 1442 },
       { file: "site-7447.webp", alt: "Boom lifts reaching the roof edge and upper level of the timber building", width: 1800, height: 1200 },
       { file: "site-7455.webp", alt: "Vertical façade framing at a corner of the exposed timber structure", width: 1800, height: 1605 },
@@ -107,13 +127,14 @@ if (projectIndexList) {
     });
   const csErectorsProjects = projectIndexData.slice(saintFrancisIndex + 1);
   const sfpuc = csErectorsProjects.find((project) => project.slug === "sep-7-sfpuc");
+  const ssfWellness = csErectorsProjects.find((project) => project.slug === "ssf-wellness");
   const sanQuentin = csErectorsProjects.find((project) => project.slug === "san-quentin-rehabilitation-center");
   const stanfordAtrium = csErectorsProjects.find((project) => project.slug === "stanford-atrium");
   const companyGroups = [
     { name: "Walters & Wolf", logo: "walters-wolf", projects: waltersWolfProjects },
     {
       name: "C/S Erectors", logo: "cs-erectors",
-      projects: [sfpuc, sanQuentin, stanfordAtrium, ...csErectorsProjects.filter((project) => project !== sfpuc && project !== sanQuentin && project !== stanfordAtrium)],
+      projects: [sfpuc, ssfWellness, sanQuentin, stanfordAtrium, ...csErectorsProjects.filter((project) => project !== sfpuc && project !== ssfWellness && project !== sanQuentin && project !== stanfordAtrium)],
     },
   ];
 
