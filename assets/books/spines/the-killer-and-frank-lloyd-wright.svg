@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="76" height="640" viewBox="0 0 76 640">
+  <title>The Killer and Frank Lloyd Wright — Casey Sherman</title>
+  <rect width="76" height="640" fill="#d8d2bd"/>
+  <rect width="76" height="190" fill="#a64336"/>
+  <path d="M0 518h76M0 541h76M11 466v174M60 466v174M11 466h49" stroke="#3b3631" stroke-width="4" fill="none"/>
+  <path d="M0 457h76v9H0z" fill="#3b3631"/>
+  <text transform="translate(26 18) rotate(90)" fill="#f5ebd5" font-family="Georgia,serif" font-size="22" textLength="156" lengthAdjust="spacingAndGlyphs">CASEY SHERMAN</text>
+  <text transform="translate(21 210) rotate(90)" fill="#302c29" font-family="Georgia,serif" font-weight="bold" font-size="33" textLength="234" lengthAdjust="spacingAndGlyphs">THE KILLER AND</text>
+  <text transform="translate(49 210) rotate(90)" fill="#302c29" font-family="Georgia,serif" font-weight="bold" font-size="30" textLength="234" lengthAdjust="spacingAndGlyphs">FRANK LLOYD WRIGHT</text>
+</svg>
