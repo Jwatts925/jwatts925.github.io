@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="76" height="640" viewBox="0 0 76 640">
+  <title>Killers of the Flower Moon — David Grann</title>
+  <rect width="76" height="640" fill="#d9a668"/>
+  <path d="M0 0h76v205H0z" fill="#292d28"/>
+  <path d="M0 492c21-16 40-8 76-26v174H0z" fill="#9e4a34"/>
+  <path d="M10 488c17-19 32-11 56-20M8 520c21-12 37-8 60-18" fill="none" stroke="#e8c48b" stroke-width="2" opacity=".65"/>
+  <text transform="translate(27 22) rotate(90)" fill="#f1d9ad" font-family="Georgia,serif" font-size="21" textLength="165" lengthAdjust="spacingAndGlyphs">DAVID GRANN</text>
+  <text transform="translate(19 223) rotate(90)" fill="#252923" font-family="Georgia,serif" font-size="33" textLength="292" lengthAdjust="spacingAndGlyphs">KILLERS OF THE FLOWER MOON</text>
+</svg>
