@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="600" viewBox="0 0 400 600">
+<title>A Dark Matter — illustrated bookshelf cover</title>
+<rect width="400" height="600" fill="#e9e8dc"/>
+<path d="M0 0h400v130H0z" fill="#216e72"/>
+<text x="200" y="72" text-anchor="middle" fill="#f5f2e9" font-family="Arial,sans-serif" font-weight="700" font-size="47" letter-spacing="2">PETER STRAUB</text>
+<path d="M40 380c45-38 89-14 115-61-8 58-52 63-86 76l43 3-30 14zM264 388c34-32 70-15 91-53-6 47-41 57-69 67l33 2-25 10zM156 479c24-20 50-10 66-36-4 33-29 41-49 47l22 2-16 8z" fill="#20363a" opacity=".65"/>
+<text x="200" y="247" text-anchor="middle" fill="#172f33" font-family="Arial,sans-serif" font-weight="800" font-size="69">A DARK</text>
+<text x="200" y="316" text-anchor="middle" fill="#172f33" font-family="Arial,sans-serif" font-weight="800" font-size="69">MATTER</text>
+<path d="M36 548h328" stroke="#216e72" stroke-width="2"/>
+<text x="200" y="572" text-anchor="middle" fill="#216e72" font-family="Arial,sans-serif" font-size="15" letter-spacing="3">2026 SHELF</text>
+</svg>
