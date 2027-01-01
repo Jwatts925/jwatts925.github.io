@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="600" viewBox="0 0 400 600">
+<title>A Short Stay in Hell — illustrated bookshelf cover</title>
+<rect width="400" height="600" fill="#222d35"/>
+<path d="M24 0v600M78 0v600M132 0v600M268 0v600M322 0v600M376 0v600M0 122h400M0 244h400M0 366h400M0 488h400" stroke="#b99a70" stroke-width="4" opacity=".55"/>
+<path d="M93 0v600M119 0v600M284 0v600M309 0v600M0 143h400M0 263h400M0 386h400M0 508h400" stroke="#d7c29c" stroke-width="1" opacity=".35"/>
+<rect x="52" y="170" width="296" height="276" fill="#1a252c" stroke="#d4b682" stroke-width="2"/>
+<text x="200" y="225" text-anchor="middle" fill="#d7c29c" font-family="Georgia,serif" font-size="21" letter-spacing="2">STEVEN L. PECK</text>
+<text x="200" y="293" text-anchor="middle" fill="#f4e8d3" font-family="Georgia,serif" font-size="37">A SHORT STAY</text>
+<text x="200" y="340" text-anchor="middle" fill="#f4e8d3" font-family="Georgia,serif" font-size="38">IN HELL</text>
+<path d="M170 395h60" stroke="#d7c29c" stroke-width="2"/>
+<circle cx="200" cy="412" r="4" fill="#d7c29c"/>
+<text x="200" y="556" text-anchor="middle" fill="#d7c29c" font-family="Georgia,serif" font-size="14" letter-spacing="3">A NOVELLA</text>
+</svg>
