@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="76" height="640" viewBox="0 0 76 640">
+  <title>A Dark Matter — Peter Straub</title>
+  <rect width="76" height="640" fill="#e9e8dc"/>
+  <rect width="76" height="183" fill="#216e72"/>
+  <path d="M12 519l10-8-4 11 13-2-12 7M48 545l9-7-3 9 12-2-11 8M28 587l9-7-3 10 12-3-11 8" fill="#252f31" opacity=".75"/>
+  <text transform="translate(28 20) rotate(90)" fill="#f4f4ea" font-family="Arial,sans-serif" font-weight="700" font-size="23" textLength="146" lengthAdjust="spacingAndGlyphs">PETER STRAUB</text>
+  <text transform="translate(22 207) rotate(90)" fill="#172f33" font-family="Arial,sans-serif" font-weight="700" font-size="38" textLength="303" lengthAdjust="spacingAndGlyphs">A DARK MATTER</text>
+</svg>
